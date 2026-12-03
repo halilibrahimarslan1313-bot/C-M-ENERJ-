@@ -1,0 +1,17 @@
+name: cim_enerji_robot
+description: CIM ENERJI Arslan Robot Kontrol Uygulamasi
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  wifi_scan: ^0.4.1+1
+  wifi_iot: ^0.3.19
+  web_socket_channel: ^2.4.0
+
+flutter:
+  uses-material-design: true
